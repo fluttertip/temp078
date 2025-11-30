@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424563699970",
+    "project_id": "aitravelplanner-f3fd7",
+    "storage_bucket": "aitravelplanner-f3fd7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424563699970:android:a38a5fcf42b3a2e63a121b",
+        "android_client_info": {
+          "package_name": "com.example.travel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6Y3dNR6t3HX4Q2EdzpdXW4oHk4eTkmtg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
